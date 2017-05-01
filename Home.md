@@ -88,10 +88,11 @@ https://github.com/shongscience/tdi/blob/master/urbanization.png
 
 
 ======== DATA SETs ========
-Airports, Train Stations, Seaports, and Routes
+
++Airports, Train Stations, Seaports, and Routes
 http://openflights.org/data.html
 
-6000 years Urbanization
++6000 years Urbanization
 http://urban.yale.edu/data
 
 
