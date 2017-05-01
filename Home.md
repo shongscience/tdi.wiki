@@ -4,7 +4,7 @@ Welcome to the tdi wiki!
 
 asdf
 
-![](https://github.com/shongscience/tdi/blob/master/geolocations.png)
+![](https://github.com/shongscience/tdi/blob/master/urbanization.png)
 
 asdf
 
