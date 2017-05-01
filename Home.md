@@ -63,7 +63,7 @@ but urbanized after the airlines were available.
 
 I guess that new airline access has helped the urbanization of Arizona and Florida area, 
 while some central-northern cities has been removed from the list of urbanization, 
-implying the declination after the airway era.  
+implying the declination after the avionic era.  
 
 
 
@@ -72,12 +72,11 @@ implying the declination after the airway era.
 
 As I have mentioned, many open data are limited to obtain fun results. I am now quite 
 interested in "scraping data" by myself. I really like to learn this technique 
-during the fellowship, if I can get the honor if the fellowship. 
+during the fellowship, if I can get the opportunity. 
 
-Then, I can combine more geolocations data with the basic airport locations and routes, 
-to find more interesting facts, like my rough "urbanization vs. ports locations". 
-
-For example, geo-tagged images, tweets, and facebook posts with airline routes and locations. 
+If so, I can combine more geolocations data with the basic airport locations and routes, 
+for finding more interesting facts, as I have found the rough "urbanization vs. ports locations" result; 
+for example, geo-tagged images, tweets, and facebook posts, correlated with airline routes and locations. 
 
 
 Thank you!
