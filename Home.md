@@ -1,12 +1,24 @@
-Welcome to the tdi wiki!
+# Welcome to the tdi wiki!
+
+========
+Airports, Train Stations, Seaports, and Routes
+http://openflights.org/data.html
+
+========
+6000 years Urbanization
+http://urban.yale.edu/data
+
+
+## 1. showing geographic locations of airports (green), seaports (blue), and trainstations (coral)
 
 ![](https://github.com/shongscience/tdi/blob/master/geolocations.png)
 
-asdf
 
-![](https://github.com/shongscience/tdi/blob/master/urbanization.png)
+### 2. comparing the geolocations of each kind port with urbanization data
 
-asdf
+![](https://github.com/shongscience/tdi/blob/master/urbanization_commentary.png)
+
+
 
 
 
