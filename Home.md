@@ -1,11 +1,9 @@
 # Welcome to the tdi wiki!
 
+I have used the two data sets below
 
-*Airports, Train Stations, Seaports, and Routes
-http://openflights.org/data.html
-
-*6000 years Urbanization
-http://urban.yale.edu/data
++ Airports, Train Stations, Seaports, and Routes : http://openflights.org/data.html
++ 6000 years Urbanization : http://urban.yale.edu/data
 
 
 1. showing geographic locations of airports (green), seaports (blue), and trainstations (coral)
